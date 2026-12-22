@@ -26,6 +26,12 @@ Only share material you have the right to publish. Please omit game files, other
 
 仅提交你有权公开的内容。不要上传游戏文件、他人的插件、完整私人日志、密钥、个人路径和存档。通常只需要一小段隐去隐私的记录。
 
+## Code contributions · 代码贡献
+
+You keep your copyright. Unless expressly agreed otherwise in advance, code and patches submitted for inclusion in this project's covered program are offered under [RHPL-NC, Article 8](LICENSES/RHPL-NC.en.md). The [Chinese text](LICENSE.md) governs. List any third-party code and its terms. Submit only material you have the right to contribute under these terms.
+
+你保留自己贡献的著作权。除非事先另有明确约定，为合入本项目受许可程序而提交的代码和补丁，按 [RHPL-NC 第八条](LICENSE.md)提供。请列出引用的第三方代码及其许可，只提交有权按这些条件贡献的内容。
+
 ## Documentation rights · 文档授权
 
 Please submit documentation changes that you can share under [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt). Credit any sources and mark modifications. If you just want to talk through an idea, the [discussion board](https://github.com/RoshutsuH-Community/RH-Core/discussions) is open.

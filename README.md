@@ -1,6 +1,6 @@
 # RH Core
 
-[简体中文](README.zh-CN.md) · [Discussions](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [Contribute](CONTRIBUTING.md) · [Docs · CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt)
+[简体中文](README.zh-CN.md) · [Discussions](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [Contribute](CONTRIBUTING.md) · [Docs · CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) · [Code · RHPL-NC](LICENSES/RHPL-NC.en.md)
 
 > **Design phase · Roshutsu & H.** This is the project repository for the future mod. We are publishing the design first. There is no installable plugin or stable API here yet.
 
@@ -28,6 +28,12 @@ Core and Mod Manager are peer foundations. Authors can use either without the ph
 | [RH Phone](https://github.com/RoshutsuH-Community/RH-Phone) | App host built on Core with Mod Manager integration · 依赖核心框架，对接模组管理 |
 
 Questions, counterexamples and design changes are welcome in English or Chinese. [How to contribute](CONTRIBUTING.md).
+
+## Code license
+
+This repository currently contains design proposals. The license for original RH-Core program code, project files, build scripts and resulting binaries released here is **RHPL-NC** (23 December 2026), subject to any separate notices. Read the [English translation](LICENSES/RHPL-NC.en.md) or the [governing Chinese text](LICENSE.md).
+
+Commercial use is prohibited. Share originals and modifications under the same license with complete matching source for every recipient. Independent extensions that only use public interfaces can keep their own licenses under Article 6. Article 7 restricts model development, training, evaluation and distillation involving Anthropic and its affiliates’ models. Independent users may use tools including Claude for specific tasks under Articles 7.5–7.6.
 
 ## Documentation license
 

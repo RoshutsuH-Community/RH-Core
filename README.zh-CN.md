@@ -1,6 +1,6 @@
 # RH 核心框架
 
-[English](README.md) · [讨论区](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [参与共建](CONTRIBUTING.md) · [文档许可 · CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt)
+[English](README.md) · [讨论区](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [参与共建](CONTRIBUTING.md) · [文档许可 · CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) · [代码许可 · RHPL-NC](LICENSE.md)
 
 > **《Roshutsu & H》社区项目，目前处于设计阶段。** 后续代码将在本仓库维护。现阶段先公开设计稿，尚未发布可安装的插件或正式接口。
 
@@ -28,6 +28,12 @@
 | [RH Phone](https://github.com/RoshutsuH-Community/RH-Phone) | App host built on Core with Mod Manager integration · 依赖核心框架，对接模组管理 |
 
 欢迎用中文或英文提出问题、反例和改进建议。[查看参与方法](CONTRIBUTING.md)。
+
+## 代码许可
+
+目前公开的是设计方案。除另有声明外，本仓库今后发布的 RH-Core 原创程序代码、工程文件、构建脚本及相应编译产物采用 **RHPL-NC**（2026 年 12 月 23 日版）。以[中文正式文本](LICENSE.md)为准，另附[英文参考译本](LICENSES/RHPL-NC.en.md)。
+
+禁止商用。分发原版或改版都要沿用同一版许可，并向每位接收者提供完整对应源码。只调用公开接口的独立扩展可依第六条自行选择许可。第七条对模型研发、训练、评测和蒸馏等用途的特别限制只针对 Anthropic 及其关联公司的模型。独立使用者仍可按第七条第五、六款使用 Claude 等工具完成具体任务。
 
 ## 文档许可
 
