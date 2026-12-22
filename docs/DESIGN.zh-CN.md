@@ -1,6 +1,6 @@
 # RH 核心框架设计草案
 
-[English](DESIGN.md) · [项目首页](../README.zh-CN.md)
+[English](DESIGN.md) · [项目首页](../README.zh-CN.md) · [讨论区](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [CC BY-NC-SA 4.0](../LICENSES/CC-BY-NC-SA-4.0.txt)
 
 ## 从一台售货机开始
 

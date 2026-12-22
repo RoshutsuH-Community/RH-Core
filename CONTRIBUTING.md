@@ -1,6 +1,6 @@
 # Contributing · 参与共建
 
-[Open a discussion through Issues · 在这里提建议](https://github.com/RoshutsuH-Community/RH-Core/issues/new/choose) · [Browse existing topics · 先看已有话题](https://github.com/RoshutsuH-Community/RH-Core/issues)
+[Discussions · 讨论构想](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [Open an issue · 提交具体建议](https://github.com/RoshutsuH-Community/RH-Core/issues/new/choose) · [Browse existing topics · 先看已有话题](https://github.com/RoshutsuH-Community/RH-Core/issues)
 
 ## English
 
@@ -25,3 +25,9 @@ Only share material you have the right to publish. Please omit game files, other
 玩法、动作和存档问题放到 RH Core，设置和快捷键放到 RH Mod Manager，应用和整机体验放到 RH Phone。跨项目建议发一份，再链接相关仓库即可。
 
 仅提交你有权公开的内容。不要上传游戏文件、他人的插件、完整私人日志、密钥、个人路径和存档。通常只需要一小段隐去隐私的记录。
+
+## Documentation rights · 文档授权
+
+Please submit documentation changes that you can share under [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt). Credit any sources and mark modifications. If you just want to talk through an idea, the [discussion board](https://github.com/RoshutsuH-Community/RH-Core/discussions) is open.
+
+提交文档改动时，请确认有权按 [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) 分享这些内容，并注明来源与改动。只想聊想法可以直接去[讨论区](https://github.com/RoshutsuH-Community/RH-Core/discussions)。

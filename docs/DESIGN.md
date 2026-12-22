@@ -1,6 +1,6 @@
 # RH Core design proposal
 
-[简体中文](DESIGN.zh-CN.md) · [Overview](../README.md)
+[简体中文](DESIGN.zh-CN.md) · [Overview](../README.md) · [Discuss](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [CC BY-NC-SA 4.0](../LICENSES/CC-BY-NC-SA-4.0.txt)
 
 ## Start with a vending machine
 

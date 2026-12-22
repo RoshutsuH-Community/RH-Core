@@ -1,8 +1,8 @@
 # RH 核心框架
 
-[English](README.md) · [参与共建](CONTRIBUTING.md)
+[English](README.md) · [讨论区](https://github.com/RoshutsuH-Community/RH-Core/discussions) · [参与共建](CONTRIBUTING.md) · [文档许可 · CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt)
 
-> **《Roshutsu & H》社区设计讨论。** 这里目前只有设计稿，尚未发布可安装的插件或正式接口。
+> **《Roshutsu & H》社区项目，目前处于设计阶段。** 后续代码将在本仓库维护。现阶段先公开设计稿，尚未发布可安装的插件或正式接口。
 
 **买两瓶水，任务加二，账本记一笔，玩家只付一次钱。** 做售货机、任务和记账的三位作者，各写自己的部分就能完成联动。
 
@@ -28,3 +28,11 @@
 | [RH Phone](https://github.com/RoshutsuH-Community/RH-Phone) | App host built on Core with Mod Manager integration · 依赖核心框架，对接模组管理 |
 
 欢迎用中文或英文提出问题、反例和改进建议。[查看参与方法](CONTRIBUTING.md)。
+
+## 文档许可
+
+本仓库的原创说明、设计稿和提案模板采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)（署名、非商业性使用、相同方式共享）。允许为非商业目的转载、翻译和改编。分享时请注明作者与来源，附上许可链接，标明改动并保留原有声明。公开分享改编版须遵守相同方式共享条款。详见[许可全文](LICENSES/CC-BY-NC-SA-4.0.txt)。
+
+署名示例　[RoshutsuH-Community 的 RH-Core 贡献者](https://github.com/RoshutsuH-Community/RH-Core)，CC BY-NC-SA 4.0，已翻译并补充示例。
+
+授权只涉及这些原创文档。游戏本体、Mod 程序、第三方素材和外部链接内容均有各自的权利归属。
